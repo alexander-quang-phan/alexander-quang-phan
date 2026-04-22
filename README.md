@@ -9,7 +9,7 @@
 
 ### 🔧 Tech Stack
 - **Languages:** Python, SQL  
-- **Libraries:** NumPy, Pandas, Matplotlib, Scikit-learn (learning in progress)  
+- **Libraries:** NumPy, Pandas, Matplotlib, Scikit-learn
 - **Tools:** Jupyter Notebook, Git, GitHub, MySQL  
 
 ---
