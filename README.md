@@ -13,7 +13,7 @@ Based in London. Open to data analyst, marketing analyst, and product analyst ro
 
 ### Selected projects
 
-- **[Pacman Decision Tree Classifier](https://github.com/alexander-quang-phan/REPO-NAME)** — From-scratch decision tree (Gini impurity, recursive construction, depth/gain stopping rules) in pure Python that controls Pacman in the UC Berkeley CS188 framework. MSc Data Science coursework.
+- **[Pacman Decision Tree Classifier]([https://github.com/alexander-quang-phan/REPO-NAME](https://github.com/alexander-quang-phan/pacman-decision-tree-classifier))** — From-scratch decision tree (Gini impurity, recursive construction, depth/gain stopping rules) in pure Python that controls Pacman in the UC Berkeley CS188 framework. MSc Data Science coursework.
 
 - **[UK COVID-19 Time-Series Analysis](https://github.com/alexander-quang-phan/REPO-NAME)** — Pandas analysis of UK government COVID-19 case and fatality data: schema standardisation, rolling averages, regional pivots, and identification of a ~2-week lag between case and fatality peaks. MSc Data Science coursework.
 
