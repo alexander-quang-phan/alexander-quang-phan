@@ -1,49 +1,23 @@
-# 👋 Hi, I'm Alexander Phan
+## Alexander Phan
 
-🎓 MSc Data Science student at King’s College London  
-💡 Building strong foundations in Python, SQL, statistics, and machine learning  
-📊 Exploring data analysis, AI, and deep learning projects  
-🌍 Based in London | Passionate about tech, learning, and growth  
+Data analyst with a year of experience at Credit Karma (Charlotte, NC) on the product analytics marketing team, where I ran A/B tests, built SQL-based segmentation analyses, and partnered with PMs and marketers to translate findings into growth decisions. Now finishing an MSc in Data Science at King's College London, deepening my foundation in machine learning, statistics, and applied data engineering.
 
----
+Based in London. Open to data analyst, marketing analyst, and product analyst roles starting September 2026.
 
-### 🔧 Tech Stack
-- **Languages:** Python, SQL  
-- **Libraries:** NumPy, Pandas, Matplotlib, Scikit-learn
-- **Tools:** Jupyter Notebook, Git, GitHub, MySQL  
+### What I work with
 
----
+**Languages:** Python, SQL  
+**Libraries:** pandas, NumPy, scikit-learn, matplotlib  
+**Tools:** BigQuery, Looker, Google Analytics, Jupyter, Git  
+**Methods:** A/B testing, experimental design, hypothesis testing, regression, cohort analysis, customer segmentation
 
-### 🚀 Current Goals
-- Strengthen Python, SQL and data science fundamentals  
-- Learn machine learning and deep learning step by step  
-- Build and share real-world projects on GitHub  
+### Background
 
----
+- MSc Data Science, King's College London (2025–2026)
+- BA/BS Quantitative Economics, Tufts University (2019–2023)
+- Product Analytics Marketing Analyst, Credit Karma (2023–2024)
 
-### 🧠 What I'm Working On
-- 🐍 Python practice projects
-- 🗄️ SQL queries and data manipulation exercises  
-- 📈 Data cleaning and visualization exercises  
-- 🤖 Introduction to ML algorithms  
+### Contact
 
----
-
-### 💬 Let’s Connect
-- https://www.linkedin.com/in/alexander-phan-9544b71b1/
-- alex.vphan@gmail.com
-
-<!--
-**alexander-quang-phan/alexander-quang-phan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Email: alex.vphan@gmail.com  
+LinkedIn: linkedin.com/in/alexander-phan-9544b71b1
