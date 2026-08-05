@@ -2,7 +2,7 @@
 
 Data and product analyst with full-time experience at Credit Karma, where I ran and analysed A/B tests, built SQL cohort and segmentation analyses, automated Looker reporting, and partnered with product managers and marketers to turn findings into growth decisions. I am now completing an MSc in Data Science at King's College London, extending that commercial analytics background through machine learning, statistics, and data engineering.
 
-Based in London. Open to data analyst, marketing analyst, product analyst, business intelligence analyst and junior data scientist roles starting October 2026.
+Based in London. Open to data analyst, marketing analyst, product analyst, and junior data scientist roles starting October 2026.
 
 ### What I work with
 
