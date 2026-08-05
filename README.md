@@ -1,4 +1,4 @@
-## Alexander Quang Phan
+## Alexander Phan
 
 Data and product analyst with 1+ year of full-time experience at Credit Karma, where I analysed A/B tests, built SQL cohort and segmentation analyses, automated Looker reporting, and partnered with product managers and marketers to turn findings into growth decisions. I am now completing an MSc in Data Science at King's College London, extending that commercial analytics background through machine learning, statistics, and experimental design.
 
