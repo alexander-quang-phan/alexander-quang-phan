@@ -1,15 +1,15 @@
-## Alexander Phan
+## Alexander Quang Phan
 
-Data analyst with a year of experience at Credit Karma (Charlotte, NC) on the product analytics marketing team, where I analyzed A/B tests, built SQL-based segmentation analyses, and partnered with PMs and marketers to translate findings into growth decisions. Now finishing an MSc in Data Science at King's College London, deepening my foundation in machine learning, statistics, and experimentation methodology.
+Data and product analyst with 1+ year of full-time experience at Credit Karma, where I analysed A/B tests, built SQL cohort and segmentation analyses, automated Looker reporting, and partnered with product managers and marketers to turn findings into growth decisions. I am now completing an MSc in Data Science at King's College London, extending that commercial analytics background through machine learning, statistics, and experimental design.
 
-Based in London. Open to data analyst, marketing analyst, and product analyst roles starting September 2026.
+Based in London. Open to data analyst, product analyst, business intelligence analyst, and junior/associate data scientist roles starting September 2026.
 
 ### What I work with
 
 **Languages:** Python, SQL  
 **Libraries:** pandas, NumPy, scikit-learn, matplotlib  
 **Tools:** BigQuery, Looker, Google Analytics, Jupyter, Git  
-**Methods:** A/B testing, experimental design, hypothesis testing, regression, cohort analysis, customer segmentation
+**Methods:** A/B testing, experimental design, hypothesis testing, regression, cohort analysis, customer segmentation, feature engineering, model evaluation
 
 ### Selected projects
 
@@ -26,4 +26,4 @@ Based in London. Open to data analyst, marketing analyst, and product analyst ro
 ### Contact
 
 Email: alex.vphan@gmail.com  
-LinkedIn: [linkedin.com/in/alexander-phan-9544b71b1](https://www.linkedin.com/in/alexander-phan-9544b71b1/)
+LinkedIn: [linkedin.com/in/alexander-quang-phan](https://www.linkedin.com/in/alexander-quang-phan/)
